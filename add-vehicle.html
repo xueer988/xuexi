@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Vehicle - AutoTrader</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header>
+        <div class="branding-h1">
+            AutoTrader Elite
+        </div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">Portal</a></li>
+                <li><a href="search.html">Explore</a></li>
+                <li><a href="register.html">Become Seller</a></li>
+                <li><a href="login.html">Access Account</a></li>
+                <li><a href="add-vehicle.html">Post Listing</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="form-card">
+            <h2 class="section-title">Submit New Asset</h2>
+            <form id="listingSubmissionForm">
+                <div class="input-row">
+                    <label for="exteriorColor">Exterior Color:</label>
+                    <input type="text" id="exteriorColor" name="exteriorColor" required>
+                </div>
+                <div class="input-row">
+                    <label for="carModel">Vehicle Model:</label>
+                    <input type="text" id="carModel" name="carModel" required>
+                </div>
+                <div class="input-row">
+                    <label for="mfgYear">Manufacturing Year:</label>
+                    <input type="number" id="mfgYear" name="mfgYear" min="1900" max="2027" required>
+                </div>
+                <div class="input-row">
+                    <label for="cityLocation">Current Location:</label>
+                    <input type="text" id="cityLocation" name="cityLocation" required>
+                </div>
+                <div class="input-row">
+                    <label for="askingPrice">Asking Price (CNY):</label>
+                    <input type="number" id="askingPrice" name="askingPrice" required>
+                </div>
+                <div class="input-row">
+                    <label for="galleryImage">Vehicle Presentation Image:</label>
+                    <input type="file" id="galleryImage" name="galleryImage" accept="image/*" required>
+                </div>
+                <button type="submit" class="action-trigger" style="width:100%">Publish Listing</button>
+            </form>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 AutoTrader. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
